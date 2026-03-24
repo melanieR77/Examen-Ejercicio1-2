@@ -1,0 +1,7 @@
+{
+  "name": "examen-ejercicio1-2",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "ng serve"
+  },
+  "dependencies
